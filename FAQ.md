@@ -1,13 +1,13 @@
 # FAQ
 
-## `iiif-studio: command not found`
+## `scriptoria: command not found`
 
 Activate the virtual environment and reinstall in editable mode:
 
 ```bash
 source .venv/bin/activate
 pip install -e .
-iiif-studio
+scriptoria
 ```
 
 ## Studio opens without a document
@@ -69,4 +69,4 @@ Always edit source pages in `docs/wiki/` inside the main repository. The GitHub 
 
 - [Studio Workflow](Studio-Workflow.md)
 - [Configuration](Configuration.md)
-- [Documentation Hub](https://github.com/nikazzio/universal-iiif-studio/blob/main/docs/index.md)
+- [Documentation Hub](https://github.com/nikazzio/scriptoria/blob/main/docs/index.md)
